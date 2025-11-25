@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_light"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Profile Header with Green Background -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/primary_green"
+            android:padding="24dp"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/imgProfilePic"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:src="@drawable/ic_profile_large"
+                android:background="@drawable/circle_background"
+                android:contentDescription="Profile Picture"/>
+
+            <TextView
+                android:id="@+id/tvUserName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ahmed Ali"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:layout_marginTop="16dp"/>
+
+            <TextView
+                android:id="@+id/tvUserEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ahmed.ali@email.com"
+                android:textSize="14sp"
+                android:textColor="@color/light_green"
+                android:layout_marginTop="4dp"/>
+
+        </LinearLayout>
+
+        <!-- Content Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Body Information Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Body Information"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Body Information Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/white"
+                android:layout_marginBottom="16dp">
+
+                <TableLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp"
+                    android:stretchColumns="1">
+
+                    <!-- Weight Row -->
+                    <TableRow
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:text="Weight"
+                            android:textSize="14sp"
+                            android:textColor="@color/text_gray"
+                            android:paddingEnd="16dp"/>
+
+                        <TextView
+                            android:id="@+id/tvWeight"
+                            android:text="75 kg"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/text_dark"
+                            android:gravity="end"/>
+
+                    </TableRow>
+
+                    <!-- Height Row -->
+                    <TableRow
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:text="Height"
+                            android:textSize="14sp"
+                            android:textColor="@color/text_gray"
+                            android:paddingEnd="16dp"/>
+
+                        <TextView
+                            android:id="@+id/tvHeight"
+                            android:text="175 cm"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/text_dark"
+                            android:gravity="end"/>
+
+                    </TableRow>
+
+                    <!-- Age Row -->
+                    <TableRow
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:text="Age"
+                            android:textSize="14sp"
+                            android:textColor="@color/text_gray"
+                            android:paddingEnd="16dp"/>
+
+                        <TextView
+                            android:id="@+id/tvAge"
+                            android:text="25 years"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/text_dark"
+                            android:gravity="end"/>
+
+                    </TableRow>
+
+                    <!-- BMI Row -->
+                    <TableRow>
+
+                        <TextView
+                            android:text="BMI"
+                            android:textSize="14sp"
+                            android:textColor="@color/text_gray"
+                            android:paddingEnd="16dp"/>
+
+                        <TextView
+                            android:id="@+id/tvBMI"
+                            android:text="24.5 (Normal)"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/primary_green"
+                            android:gravity="end"/>
+
+                    </TableRow>
+
+                </TableLayout>
+
+            </androidx.cardview.widget.CardView>
+
+            <!-- Daily Goals Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Daily Goals"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_dark"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Daily Goals Card -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@color/white"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <!-- Calorie Goal -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Calorie Goal"
+                            android:textSize="14sp"
+                            android:textColor="@color/text_gray"/>
+
+                        <TextView
+                            android:id="@+id/tvCalorieGoal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="2000 kcal"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/text_dark"/>
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/background_light"
+                        android:layout_marginVertical="8dp"/>
+
+                    <!-- Protein Goal -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Protein Goal"
+                            android:textSize="14sp"
+                            android:textColor="@color/text_gray"/>
+
+                        <TextView
+                            android:id="@+id/tvProteinGoal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="150g"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/protein_blue"/>
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/background_light"
+                        android:layout_marginVertical="8dp"/>
+
+                    <!-- Carbs Goal -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_marginBottom="12dp">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Carbs Goal"
+                            android:textSize="14sp"
+                            android:textColor="@color/text_gray"/>
+
+                        <TextView
+                            android:id="@+id/tvCarbsGoal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="250g"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/carbs_orange"/>
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/background_light"
+                        android:layout_marginVertical="8dp"/>
+
+                    <!-- Fats Goal -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="Fats Goal"
+                            android:textSize="14sp"
+                            android:textColor="@color/text_gray"/>
+
+                        <TextView
+                            android:id="@+id/tvFatsGoal"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="65g"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/fats_red"/>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+            <!-- Add Meal Button -->
+            <Button
+                android:id="@+id/btnAddMeal"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Add Meal"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:background="@drawable/button_background"
+                android:layout_marginBottom="12dp" />
+
+            <!-- View Meals Button -->
+            <Button
+                android:id="@+id/btnViewMeals"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="View My Meals"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:background="@drawable/button_background"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Edit Profile Button -->
+            <Button
+                android:id="@+id/btnEditProfile"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Edit Profile"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:background="@drawable/button_background"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- Logout Button -->
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Logout"
+                android:textSize="16sp"
+                android:textColor="@color/fats_red"
+                android:background="@drawable/button_outline_background"
+                android:layout_marginBottom="24dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
